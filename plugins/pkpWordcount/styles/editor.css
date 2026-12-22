@@ -1,24 +1,24 @@
 /**
  * @file plugins/pkpWordcount/styles/editor.css
  *
- * Copyright (c) 2014-2020 Simon Fraser University
- * Copyright (c) 2003-2020 John Willinsky
+ * Copyright (c) 2014-2026 Simon Fraser University
+ * Copyright (c) 2003-2026 John Willinsky
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
  *
  * @brief Additional CSS for TinyMCE PKP wordcount display
  */
 
-/* Optional: Adjust the positioning of the wordcount text. */
-.mce-pkpwordcount {
-	margin: 2px 0 2px 2px;
-	padding: 8px;
+/* The wordcount text, at the start of the status bar. */
+.tox .tox-statusbar__text-container .pkpwordcount {
+	margin-right: auto;
+	padding: 0 2px;
+	text-transform: none;
 }
 
-/* Optional: Remove the html path code from the status bar. */
-.mce-path {
-	display: none !important;
+.tox .tox-statusbar__text-container .pkpwordcount.disabled {
+	opacity: 0.5;
 }
 
-.mce-maxReached {
+.tox .tox-statusbar__text-container .pkpwordcount.maxReached {
 	color: red;
 }
