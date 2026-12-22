@@ -19,6 +19,9 @@
  *  For commercial licenses see https://www.tiny.cloud/
  *
  *  Version: 5.10.9 (2023-11-15)
+ *
+ *  Changed by PKP, December 2026: only the Word filter was taken out of the
+ *  paste plugin, and wrapped to run on TinyMCE 6 and later.
  */
 (function () {
     'use strict';
